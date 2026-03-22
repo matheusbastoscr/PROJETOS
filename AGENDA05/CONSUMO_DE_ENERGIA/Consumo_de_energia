@@ -1,0 +1,25 @@
+# Lista com os aparelhos sugeridos
+aparelhos = ["Geladeira", "Fogão", "Micro-ondas"]
+
+print("--- Calculadora de Consumo Elétrico Mensal ---")
+
+for item in aparelhos:
+    print(f"\nConfigurando dados para: {item}")
+    
+    # Solicita a potência
+    potencia = float(input(f"Digite a potência do(a) {item} em Watts (W): "))
+    
+    # Solicita o tempo de uso
+    horas_dia = float(input(f"Digite o tempo de uso diário do(a) {item} em horas: "))
+    
+    # Realiza o cálculo baseado na fórmula fornecida
+    # consumo_mensal = (potencia * horas_dia * 30) / 1000
+    consumo_mensal = (potencia * horas_dia * 30) / 1000
+    
+    # Exibe o resultado formatado
+    print("-" * 30)
+    print(f"Aparelho: {item}")
+    print(f"Consumo estimado: {consumo_mensal:.2f} kWh/mês")
+    print("-" * 30)
+
+print("\nCálculos finalizados!")
